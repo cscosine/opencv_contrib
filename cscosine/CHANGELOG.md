@@ -4,8 +4,9 @@
 
 - No change here: the tag follows the opencv fork's `v5.1.0-cpu.4` (a rebuild on third_party_base_libs 0.1.1).
 
-## v5.1.0-cpu.3 (and v5.1.0-cuda.1, to tag once csopencvcuda has built it)
+## v5.1.0-cpu.3 and v5.1.0-cuda.1
 
+- `v5.1.0-cuda.1`: built and released by csopencvcuda `v5.1.0-cuda.1` on third_party_base_libs 0.1.1.
 - No change here: the tag follows the opencv fork's `v5.1.0-cpu.3` (an assembler fix), so both forks keep the same
   tags. `v5.1.0-cpu.2` was never released either.
 
