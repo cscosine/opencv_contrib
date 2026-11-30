@@ -1,5 +1,10 @@
 # Changelog of the cscosine fork of opencv_contrib
 
+## v5.1.0-cpu.5 and v5.1.0-cuda.2
+
+- No change here: the tags follow the opencv fork's `v5.1.0-cpu.5` and `v5.1.0-cuda.2` (rebuilds on csCMake 1.2.0 and
+  third_party_base_libs 0.1.2).
+
 ## v5.1.0-cpu.4
 
 - No change here: the tag follows the opencv fork's `v5.1.0-cpu.4` (a rebuild on third_party_base_libs 0.1.1).
